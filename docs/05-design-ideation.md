@@ -3,7 +3,7 @@ title: Ideation and Concept Generation
 ---
 ## Summary of Process
 
->The team decided to keep the best aspects of each iterated design for the final product, understanding how each design presents a unique characteristic while being incomplete itself. This conclusion was informed by the User Needs process, and it was determined that interaction and display for the user was very important. It was also determined that light, moisture, and temperature were the key measurments that users wanted. However, due to the split of the original team and the scope of the class, the most important system was identified as light sensing since it is such a simple thing to overlook and requires precision as well as a light shade to acquire the best light level.
+>The team decided to keep the best aspects of each iterated design for the final product, understanding how each design presents a unique characteristic while being incomplete itself. This conclusion was informed by the User Needs process, and it was determined that interaction and display for the user was very important. It was also determined that light, moisture, and temperature were the key measurments that users wanted. However, due to the split of the original team and the scope of the class, the most important system was identified as light sensing since it is such a simple thing to overlook and requires precision as well as a light shade to acquire the best light level. The final product was based off a toned-down Product 3 design due to its simplicity, accessibility, and alignment with project objectives.
 
 ## Generating Ideas
 
