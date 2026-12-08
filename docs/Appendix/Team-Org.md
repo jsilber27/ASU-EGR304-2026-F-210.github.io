@@ -7,7 +7,7 @@ tags:
 
 ## Team Goals
 
-List at least five shared goals that reflect a successful product with regard to EGR3X4. Focus on team / product goals that are deeper than "getting an A".
+List at least five shared goals that reflect a successful product with regard to EGR304. Focus on team / product goals that are deeper than "getting an A".
 
 1. To develop an outstanding product and design as a team that meets professional industry standards and the confines of the EGR 304 class. 
 2. To learn about the industry ins and outs and how to navigate them successfully by using EGR 304 class as a form of industry connection.  
@@ -22,10 +22,8 @@ _**Appendix Table 1**: Team Member Communication Modes_
 
 |Name                 | First Choice Communication | Second Choice Communication | Third Choice Communication |
 |---------------------|----------------------------|-----------------------------|----------------------------|
-|Troy |  Text | Discord | Email |
+
 |Jacob |  Text | Discord | Email |
-|Carlos |  Text | Discord | Email |
-|Herman |  Text | Email | Email |
 
 ### Main Method for Group Communication
 
@@ -47,29 +45,26 @@ _**Appendix Table 2**: Weekly Schedule_
 
 | Time | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday |
 | :------: | :----: | :----: | :----: | :----: | :----: | :----: | :-----: |
-| 8:00 AM | - | C | C | C | C | - | - |
-| 9:00 AM | - | C | C | C | C | - | - |
-| 10:00 AM | C | C | - | C | - | C | C |
-| 11:00 AM | J,C | J,C | - | J,C | - | J,C | J,C |
-| 12:00 PM | J,C | C | C | C | C | C | J,C |
-| 1:00 PM | J,C | H | - | H | C | C | J,C |
-| 2:00 PM | J,C | H | - | H | C | J,C | J,C |
-| 3:00 PM | J | H | C | H | C | J | J |
-| 4:00 PM | J | H | C,H | H | C | J | J |
-| 5:00 PM | - | T | J,C,T | - | J,C,T | - | - |
-| 6:00 PM | - | C,T | J,C,T | C | J,C,T | - | - |
-| 7:00 PM | - | C,T | J,C,T | C | J,C,T | - | - |
-| 8:00 PM | - | C,T | J,C,T | C | J,C,T | - | - |
+| 8:00 AM | - | - | - | - | - | - | - |
+| 9:00 AM | - | - | - | - | - | - | - |
+| 10:00 AM | - | - | - | - | - | - | - |
+| 11:00 AM | J | J | - | J | - | J | J |
+| 12:00 PM | J | - | - | - | - | - | J |
+| 1:00 PM | J | - | - | - | - | - | J |
+| 2:00 PM | J | - | - | - | - | J | J |
+| 3:00 PM | J | - | - | - | - | J | J |
+| 4:00 PM | J | - | - | - | - | J | J |
+| 5:00 PM | - | - | J | - | J | - | - |
+| 6:00 PM | - | - | J | - | J | - | - |
+| 7:00 PM | - | - | J | - | J | - | - |
+| 8:00 PM | - | - | J | - | J | - | - |
 | 9:00 PM | - | - | - | - | - | - | - |
 
 _**Table Legend for Appendix Table 2**_
 
 | Name | Abbreviation |
 | ----- | :------: |
-| Troy | T |
 | Jacob | J |
-| Herman | H |
-| Carlos | C |
 
 
 ## Meeting Coordination
@@ -96,11 +91,11 @@ _**Appendix Table 2**: Project Roles and Duties_
 
 Meeting leader - Jacob
 
-Meeting recorder - Troy 
+Meeting recorder - Jacob 
 
-Assignment leader - Herman    
+Assignment leader - Jacob    
 
-Project monitor - Carlos
+Project monitor - Jacob
 
 Project roles will change every other week by rotating schedule with each member moving down to the role below their current and the bottom going back up to the top. Team members will advocate for themselves in extenuating circumstances when team roles produce a conflict of interest, and the team will agree upon how to resolve such instances internally. Additionally, technical responsibilities will be distributed according to each member’s strengths, and milestones will be recorded via the project schedule. 
 
@@ -116,11 +111,5 @@ Conflicts of interest should be discussed as soon as they arise and the team sha
 
 ## Signatures
 
-Herman Williams   —–– Team 205
-
-Carlos Valenzuela  —–– Team 205
-
-Troy Owen —–– Team 205
-
-Jacob Silber —— Team 205
+Jacob Silber —— Team 210
 
