@@ -22,7 +22,6 @@ _**Appendix Table 1**: Team Member Communication Modes_
 
 |Name                 | First Choice Communication | Second Choice Communication | Third Choice Communication |
 |---------------------|----------------------------|-----------------------------|----------------------------|
-
 |Jacob |  Text | Discord | Email |
 
 ### Main Method for Group Communication
