@@ -4,4 +4,4 @@ title: Resources
 
 ## Final Board Product
 
-[!Product](FullTeam.jpg)
+![Product](image/FullTeam.jpg)
