@@ -2,7 +2,7 @@
 title: Team Block Diagram
 ---
 
-[Block Diagram](BlockDiagram.png)
+[Block Diagram](image/BlockDiagram.png)
 
 Our Block Diagram was formatted in a cascading manner to illustrate the flow of communication between board, from the sensing to actuation.
 
