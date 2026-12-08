@@ -7,7 +7,7 @@ tags:
 <center>
 <font size="8">Project MonCo<br>
 <font size="5">Team 210<br>
-**Submission: December, 17, 2026**<br>
+**Submission: December, 7, 2026**<br>
 Fall 2026<br>
 <font size="4">Arizona State University<br>
 **EGR 304**<br>
