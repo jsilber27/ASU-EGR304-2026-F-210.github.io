@@ -4,7 +4,7 @@ title: Team Block Diagram
 
 ![Block Diagram](image/BlockDiagram.png)
 
-Our Block Diagram was formatted in a cascading manner to illustrate the flow of communication between board, from the sensing to actuation.
+Our Block Diagram was formatted in a cascading manner to illustrate the flow of communication between boards, from the sensing to actuation.
 
 This diagram clearly shows an analog sensor light. The sensor measurement communicates with the  actuation board (rightmost) to move motors in accordance with light measurements raising and lowering shade. This block diagram clearly defines the way the light sensor communicatioes with the motor to fulfill the requirement for light-motion sensing-reaction
 
